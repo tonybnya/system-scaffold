@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Design Interview Prep</title>
+    <link href="css/api-design.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+    <style>
+      a.card-link {
+        text-decoration: none;
+        display: block;
+        color: inherit;
+        transition:
+          transform 0.15s ease,
+          box-shadow 0.15s ease;
+      }
+      a.card-link:hover {
+        transform: translateY(-2px);
+      }
+      .card-link:hover .card {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      }
+      .grid-layout {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.25rem;
+        margin-top: 2rem;
+      }
+      @media (max-width: 600px) {
+        .grid-layout {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <h1>System Design Reference</h1>
+      <p class="subtitle">
+        Complete guide to system design interview topics and patterns.
+      </p>
+
+      <div class="grid-layout">
+        <a href="references/core-concepts.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #e8eeff">🧠</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">Core Concepts</div>
+                <div class="csub">Fundamentals of distributed systems</div>
+              </div>
+              <span class="badge" style="background: #e8eeff; color: #1a56f0"
+                >Theory</span
+              >
+            </div>
+          </div>
+        </a>
+
+        <a href="references/api-design.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #e2f5ef">🔌</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">API Design</div>
+                <div class="csub">REST, GraphQL, gRPC & patterns</div>
+              </div>
+              <span class="badge" style="background: #e2f5ef; color: #0d7a5f"
+                >Design</span
+              >
+            </div>
+          </div>
+        </a>
+
+        <a href="references/api-design-practice.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #fdf0ec">✍️</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">API Design Practice</div>
+                <div class="csub">Practical examples and mocks</div>
+              </div>
+              <span class="badge" style="background: #fdf0ec; color: #d44a1e"
+                >Practice</span
+              >
+            </div>
+          </div>
+        </a>
+
+        <a href="references/data-modeling.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #fff3e2">🗄️</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">Data Modeling</div>
+                <div class="csub">SQL, NoSQL, Schemas & Sharding</div>
+              </div>
+              <span class="badge" style="background: #fff3e2; color: #b85e00"
+                >Storage</span
+              >
+            </div>
+          </div>
+        </a>
+
+        <a href="references/common-patterns.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #f0ebff">🧩</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">Common Patterns</div>
+                <div class="csub">Architecture and design patterns</div>
+              </div>
+              <span class="badge" style="background: #f0ebff; color: #6b38d4"
+                >Architecture</span
+              >
+            </div>
+          </div>
+        </a>
+
+        <a href="references/key-technologies.html" class="card-link">
+          <div class="card">
+            <div class="ch">
+              <div class="ico" style="background: #fce8f5">⚙️</div>
+              <div style="flex: 1; min-width: 0">
+                <div class="ctitle">Key Technologies</div>
+                <div class="csub">Redis, Kafka, Zookeeper, etc.</div>
+              </div>
+              <span class="badge" style="background: #fce8f5; color: #b5338a"
+                >Tech Stack</span
+              >
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

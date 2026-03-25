@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12 API Design Best Practices — Python Exercises</title>
+    <link rel="stylesheet" href="../css/api-design-practice.css" />
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
+  </head>
+  <body>
+    <nav class="global-nav" style="padding: 1rem; background: var(--bg, #f8f9fa); border-bottom: 1px solid var(--border, #e5e7eb); display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; font-family: system-ui, -apple-system, sans-serif; font-size: 0.9rem;">
+      <a href="../index.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">Home</a>
+      <a href="core-concepts.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">Core Concepts</a>
+      <a href="api-design.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">API Design</a>
+      <a href="api-design-practice.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">API Practice</a>
+      <a href="data-modeling.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">Data Modeling</a>
+      <a href="common-patterns.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">Common Patterns</a>
+      <a href="key-technologies.html" style="text-decoration: none; color: var(--text, #374151); font-weight: 500;">Key Technologies</a>
+    </nav>
+    <div class="hero">
+      <h1>12 API Design <span>Best Practices</span></h1>
+      <p>
+        Hands-on Python exercises mapping each best practice to Flask, Django,
+        and FastAPI — for system design interview mastery.
+      </p>
+      <div class="legend">
+        <div class="legend-item">
+          <div class="dot dot-flask"></div>
+          Flask
+        </div>
+        <div class="legend-item">
+          <div class="dot dot-django"></div>
+          Django REST
+        </div>
+        <div class="legend-item">
+          <div class="dot dot-fastapi"></div>
+          FastAPI
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="filter-btn active" onclick="filter('all', this)">
+        All 12
+      </button>
+      <button class="filter-btn" onclick="filter('flask', this)">Flask</button>
+      <button class="filter-btn" onclick="filter('django', this)">
+        Django
+      </button>
+      <button class="filter-btn" onclick="filter('fastapi', this)">
+        FastAPI
+      </button>
+      <button class="filter-btn" onclick="filter('done', this)">Done</button>
+      <div class="progress-wrap">
+        <span class="progress-label" id="prog-label">0 / 12</span>
+        <div class="progress-bar">
+          <div class="progress-fill" id="prog-fill" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <footer>
+      Built for system design interview prep &mdash; exercises by Hello
+      Interview methodology
+    </footer>
+
+    <script type="module" src="../js/apiDesignPratice.js"></script>
+  </body>
+</html>
