@@ -558,3 +558,4 @@ function buildCard(t) {
 }
 
 renderAll();
+window.pick = pick;

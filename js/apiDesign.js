@@ -175,3 +175,4 @@ function renderAll() {
 }
 
 renderAll();
+window.pick = pick;

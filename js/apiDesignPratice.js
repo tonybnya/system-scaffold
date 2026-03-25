@@ -724,3 +724,6 @@ document.head.insertAdjacentHTML(
 
 renderCards();
 updateProgress();
+
+window.switchTab = switchTab;
+window.toggleDone = toggleDone;

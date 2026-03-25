@@ -563,3 +563,5 @@ function renderAll() {
 
 renderNav();
 renderAll();
+window.pick = pick;
+window.setCat = setCat;
